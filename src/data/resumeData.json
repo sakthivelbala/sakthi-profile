@@ -1,0 +1,244 @@
+{
+  "personal": {
+    "name": "Sakthivel Balakrishnan",
+    "title": "Senior Full Stack Engineer",
+    "phone": "+91 9489658011",
+    "email": "sakthivelbalakrishnan@gmail.com",
+    "location": "Chennai, India",
+    "dob": "1998-02-04",
+    "languages": ["English", "Tamil"],
+    "careerStartDate": "2019-01-01"
+  },
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/sakthivel-balakrishnan/",
+    "github": "https://github.com/sakthivelbala",
+    "website": "https://profile.codewithsakthi.com/"
+  },
+  "summary": "Dynamic and results-driven Senior Full Stack Developer specializing in back-end heavy engineering and scalable distributed systems. With extensive expertise in Java, Spring Boot, and React, I architect and deploy high-performance enterprise applications across diverse industries including e-commerce, retail, and healthcare. \n\nMy passion lies in untangling complex business logic, optimizing database interactions, and establishing bulletproof CI/CD pipelines. I thrive in remote, agile environments where cross-functional collaboration and robust system architecture directly translate to tangible business value.",
+  "metrics": [
+    { "label": "Enterprise Projects Delivered", "value": "15+" },
+    { "label": "Microservices Architected", "value": "40+" },
+    { "label": "Production Uptime Maintained", "value": "99.9%" }
+  ],
+  "coreCompetencies": [
+    {
+      "title": "Distributed Systems",
+      "description": "Architecting resilient, highly available microservices using Spring Boot and robust API design."
+    },
+    {
+      "title": "Cloud Infrastructure",
+      "description": "Deploying and managing scalable, fault-tolerant architectures across AWS and Azure."
+    },
+    {
+      "title": "CI/CD Automation",
+      "description": "Building zero-downtime deployment pipelines with Jenkins, Docker, and Buildkite."
+    },
+    {
+      "title": "Database Optimization",
+      "description": "Tuning complex queries and designing highly performant PostgreSQL and Oracle schemas."
+    }
+  ],
+  "technicalSkills": {
+    "Languages": ["Java 17/11", "JavaScript (ES6+)", "TypeScript", "SQL"],
+    "Back-end Architecture": ["Spring Boot", "Spring Cloud", "Microservices", "Spring Data JPA", "Spring Security", "Spring Batch", "RESTful APIs", "GraphQL", "Netflix DGS"],
+    "Front-end Ecosystem": ["React.js", "Redux", "Angular", "HTML5", "Tailwind CSS", "CSS3"],
+    "Databases & Caching": ["PostgreSQL", "MySQL", "Oracle", "Redis"],
+    "Cloud & DevOps": ["AWS (EC2, S3, RDS, Lambda)", "Azure DevOps", "Docker", "Kubernetes", "PCF (Pivotal Cloud Foundry)", "Jenkins", "Buildkite"],
+    "Testing & Monitoring": ["JUnit", "Mockito", "Spring Test", "Postman", "Maven", "Git", "PagerDuty", "Splunk"]
+  },
+  "projects": [
+    {
+      "id": "p_freya",
+      "name": "Freya Fusion Submission",
+      "company": "Freyr Technologies",
+      "techStack": ["Java", "Spring Boot", "React"],
+      "description": "Architecting and implementing a highly secure, distributed data submission pipeline utilizing Java 17 and Spring Boot microservices. Designed the core ingestion APIs to handle strict regulatory compliance schemas, incorporating OAuth2 for robust authentication. Modernized the front-end interface using React, establishing a component-driven architecture that communicates asynchronously with the back-end via RESTful APIs, resulting in a highly responsive and fault-tolerant submission workflow.",
+      "impact": "Spearheading the modernization of the Fusion Submission platform."
+    },
+    {
+      "id": "p_konnectco",
+      "name": "Konnectco",
+      "company": "Freyr Technologies",
+      "techStack": ["Java", "Spring Boot", "Angular"],
+      "description": "Engineered the foundational back-end architecture leveraging Spring Boot and Spring Data JPA. Designed highly normalized PostgreSQL database schemas to support complex relational data models while ensuring transactional integrity across microservices. Implemented comprehensive RESTful endpoints and integrated minimal but essential Angular UI components to provide administrative control panels, ensuring seamless data flow and horizontal scalability.",
+      "impact": "Successfully delivered the application's back-end infrastructure on schedule."
+    },
+    {
+      "id": "p_wayfair",
+      "name": "Admin Sales Suite",
+      "company": "Wayfair",
+      "techStack": ["Java", "Spring Boot", "React", "AWS", "OAuth2"],
+      "description": "Developed a sophisticated security gateway using Java, Spring Security, and OAuth2 to facilitate secure user session impersonation. The module was seamlessly embedded into the React-based Admin Sales Suite using cross-origin iframe communication protocols. Implemented strict audit logging and role-based access controls (RBAC) to ensure that support executives could debug stateful production issues without compromising core credential integrity or violating compliance standards.",
+      "impact": "Reduced support ticket resolution time by 15% globally."
+    },
+    {
+      "id": "p_nxtgen",
+      "name": "Nxtgen Beneficiary Online",
+      "company": "Walmart Global Tech",
+      "techStack": ["Java", "Spring Boot", "Microservices"],
+      "description": "Spearheaded the modernization of legacy monolithic static applications into a decoupled, cloud-native microservices architecture. Utilized Spring Boot to build highly concurrent backend services that handle critical associate beneficiary data. Implemented advanced caching mechanisms with Redis to drastically reduce database latency and designed robust, versioned REST APIs to serve a newly developed dynamic front-end, dramatically improving the user experience for thousands of associates.",
+      "impact": "Led back-end development driving a 20% increase in processing efficiency."
+    },
+    {
+      "id": "p_audit",
+      "name": "Coverage Audit Batch Processor",
+      "company": "Walmart Global Tech",
+      "techStack": ["Spring Batch", "Java", "PostgreSQL", "Looper Pro"],
+      "description": "Architected a fault-tolerant, high-volume batch processing engine utilizing Spring Batch and Java. The system was designed to ingest, parse, and validate massive datasets of associate benefits data asynchronously. Implemented complex chunk-oriented processing and retry semantics to handle transient database failures. Integrated the pipeline with Walmart's Looper Pro platform, ensuring highly reliable, scheduled executions that pinpointed critical coverage gaps with zero data loss.",
+      "impact": "Drove a 20% increase in overall data processing efficiency and identified critical coverage gaps."
+    },
+    {
+      "id": "p_boss",
+      "name": "BOSS (Benefits One Stop Solution)",
+      "company": "Walmart Global Tech",
+      "techStack": ["Java", "Spring Boot", "Angular", "Microservices"],
+      "description": "Engineered a resilient, domain-driven microservices ecosystem using Spring Boot and Spring Cloud. Built robust aggregator services to compose data from multiple downstream legacy systems, exposing clean APIs to an Angular front-end. Implemented circuit breakers and fallback mechanisms to ensure the UI remained highly available for Employee Support executives, significantly optimizing response times during high-traffic enrollment periods.",
+      "impact": "Optimized back-end services to improve system performance and response times."
+    },
+    {
+      "id": "p_epos",
+      "name": "E-POS Microservices Platform",
+      "company": "NielsenIQ",
+      "techStack": ["Spring Boot", "Microservices", "React", "AWS", "Jenkins"],
+      "description": "Architected a centralized data collection platform transitioning from a legacy monolith to a scalable Spring Boot microservices architecture. Designed complex data ingestion APIs to handle high-concurrency requests from global auditors. Automated the entire deployment lifecycle using declarative Jenkins CI/CD pipelines, containerizing applications with Docker to ensure consistent environments across AWS EC2 instances, drastically accelerating feature delivery.",
+      "impact": "Streamlined global deployments through a custom Jenkins CI/CD pipeline, drastically increasing release frequency."
+    },
+    {
+      "id": "p_advance",
+      "name": "Advance Purchase",
+      "company": "NielsenIQ",
+      "techStack": ["Spring Boot", "Microservices", "Java"],
+      "description": "Developed robust back-end microservices utilizing Java and Spring Boot designed specifically for high-throughput data maintenance. Engineered efficient persistence layers using Spring Data JPA and optimized SQL queries to manage complex state transitions. Implemented comprehensive unit and integration testing strategies using JUnit and Mockito to guarantee business logic integrity before deployment.",
+      "impact": "Enhanced data collection mechanisms for key customer-facing applications."
+    },
+    {
+      "id": "p_711",
+      "name": "Enterprise Platform",
+      "company": "7-Eleven",
+      "techStack": ["Spring Boot", "Pivotal Cloud Foundry (PCF)", "Azure DevOps"],
+      "description": "Designed and implemented a highly scalable data transfer architecture deployed on Pivotal Cloud Foundry (PCF). Utilized Spring Boot to build stateless microservices capable of processing and chunking massive volumes of enterprise data efficiently. Pioneered pipeline-as-code methodologies in Azure DevOps, drastically reducing manual deployment overhead and enabling automated, zero-downtime releases across multiple staging environments.",
+      "impact": "Achieved an 80% reduction in manual deployment efforts by pioneering pipeline-as-code best practices."
+    },
+    {
+      "id": "p_american",
+      "name": "Pilot Trip Trade System",
+      "company": "American Airlines",
+      "techStack": ["Spring Boot", "Angular", "Java"],
+      "description": "Delivered a full-stack solution bridging a dynamic Angular front-end with a powerful Spring Boot back-end. Engineered complex scheduling algorithms and RESTful services to optimize pilot shift trading and communication. Implemented real-time data synchronization and rigorous back-end validation to prevent scheduling conflicts, significantly enhancing operational efficiency for airline administration.",
+      "impact": "Considerably enhanced pilot scheduling efficiency."
+    },
+    {
+      "id": "p_pepsico",
+      "name": "Enterprise One Network",
+      "company": "Pepsico",
+      "techStack": ["Spring Boot", "Microservices", "REST"],
+      "description": "Architected a robust data integration layer utilizing Spring Boot microservices. Built scalable consumers to ingest varied data formats from multiple disparate resources. Engineered a custom transformation engine to sanitize, map, and stream the consolidated data into dynamic CSV payloads, seamlessly interfacing with the client’s REST-based database endpoints to ensure continuous, high-fidelity data synchronization.",
+      "impact": "Consolidated large data volumes into a centralized repository."
+    }
+  ],
+  "experience": [
+    {
+      "id": 1,
+      "company": "Freyr Technologies",
+      "role": "Full Stack Developer",
+      "tenure": "Jan 2026 - Present",
+      "location": "Remote",
+      "responsibilities": [
+        "Leading full-stack engineering for the Freya Fusion Submission project (May 2026 - Present) utilizing Java Spring Boot and React to build secure, compliant data submission pipelines.",
+        "Engineered the core back-end microservices and database schemas for the Konnectco project (Jan 2026 - May 2026) using Spring Boot, alongside minimal Angular UI integrations."
+      ],
+      "achievements": [
+        "Successfully delivered the Konnectco application's back-end infrastructure on schedule, ensuring scalability and robust data integrity.",
+        "Spearheading the modernization of the Fusion Submission platform with high-performance Spring Boot architectures and modern React components."
+      ]
+    },
+    {
+      "id": 2,
+      "company": "Wayfair (via Canterr Contractor)",
+      "role": "Full Stack Developer",
+      "tenure": "Mar 2025 - Dec 2025",
+      "location": "Remote",
+      "responsibilities": [
+        "Engineered comprehensive back-end features for the Admin Sales Suite using modern Java and Spring Boot methodologies.",
+        "Architected and deployed highly available, scalable Spring Boot microservices onto AWS infrastructure.",
+        "Implemented rigorous automated CI/CD pipelines utilizing Buildkite to guarantee reliable and fast software delivery."
+      ],
+      "achievements": [
+        "Built a user impersonation module (with iframe) that reduced support ticket resolution time by 15%.",
+        "Ensured 99.9% uptime and stability for the Quotes Suite by managing critical incidents via PagerDuty.",
+        "Sped up release frequency by introducing automated deployment pipelines.",
+        "Enhanced user satisfaction by closely collaborating with design teams to integrate user feedback into features."
+      ]
+    },
+    {
+      "id": 3,
+      "company": "Walmart Global Technologies",
+      "role": "Full Stack Developer",
+      "tenure": "Sep 2023 - Mar 2025",
+      "location": "Remote",
+      "responsibilities": [
+        "Modernized a legacy employee benefits system by designing and building scalable Java/Spring Boot microservices from scratch.",
+        "Built 'Coverage Audit,' a high-volume batch processing tool utilizing Spring Batch to verify associate coverage across the enterprise.",
+        "Developed cohesive Angular front-end components seamlessly integrated with Java microservices for the BOSS application.",
+        "Delivered reliable CI/CD pipelines by collaborating with Walmart's cloud-native Looper Pro platform."
+      ],
+      "achievements": [
+        "Led the back-end development for the Nextgen Beneficiary Online platform, driving a 20% increase in processing efficiency.",
+        "Optimized back-end services, conducting rigorous profiling to improve system performance, response times, and overall user experience."
+      ]
+    },
+    {
+      "id": 4,
+      "company": "NielsenIQ",
+      "role": "Full Stack Developer",
+      "tenure": "Apr 2021 - Sep 2023",
+      "location": "Remote",
+      "responsibilities": [
+        "Centralized vendor data collection for thousands of auditors by architecting the E-POS microservices platform.",
+        "Enhanced data collection mechanisms by developing the Advance Purchase microservice for key customer-facing applications.",
+        "Automated comprehensive AWS deployments and ensured timely project delivery."
+      ],
+      "achievements": [
+        "Implemented an automated CI/CD tool using Jenkins that completely streamlined deployments and enabled a highly iterative release cycle."
+      ]
+    },
+    {
+      "id": 5,
+      "company": "Cognizant Technology Solutions",
+      "role": "Back-end Developer",
+      "tenure": "Jan 2019 - Apr 2021",
+      "location": "Remote",
+      "responsibilities": [
+        "Enabled efficient chunked data transfer by architecting enterprise microservices for the 7-Eleven Enterprise Platform on Pivotal Cloud Foundry (PCF).",
+        "Considerably enhanced pilot scheduling efficiency by designing and testing Spring Boot applications for the American Airlines Pilot Trade System.",
+        "Consolidated large data volumes into a centralized repository by engineering a scalable data transfer microservice for PepsiCo."
+      ],
+      "achievements": [
+        "Achieved an 80% reduction in manual deployment efforts across multiple projects by leading modern CI/CD implementations in Azure DevOps."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Tech. in Computer Science Engineering",
+      "institution": "SRM Institute of Science & Technology",
+      "timeline": "2015 - 2019"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Spring Boot Microservices Mastery",
+      "link": "https://www.udemy.com/certificate/UC-b3391761-c868-4087-950f-1b3bc9311163/"
+    },
+    {
+      "name": "React Native Mobile Engineering",
+      "link": "https://www.udemy.com/certificate/UC-d4289169-59af-4369-8ba7-370b615cfffb/"
+    }
+  ],
+  "patents": [
+    {
+      "name": "System and Method for Advanced Data Processing (201841045042)",
+      "link": "http://ipindia.gov.in/writereaddata/Portal/IPOJournal/1_4785_1/Part-1.pdf"
+    }
+  ]
+}
